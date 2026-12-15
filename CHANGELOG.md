@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.14.3
+
+### Changed
+
+- Updated `yt-dlp` to `2026.12.12`
+
 ## 0.14.2
 
 ### Changed
